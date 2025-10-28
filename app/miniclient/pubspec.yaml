@@ -1,0 +1,30 @@
+name: miniclient
+description: Miniclient study app
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.2.0
+  flutter: ^3.16.3
+
+dependencies:
+  tide_remote_client:
+    path: ../../utility/tide_remote_client
+  tide_design_system:
+    path: ../../utility/tide_design_system
+  flutter:
+    sdk: flutter
+  insight_weather:
+    path: ../../feature/insight_weather
+  tide_monitoring:
+    path: ../../utility/tide_monitoring
+  tide_di:
+    path: ../../utility/tide_di
+
+dev_dependencies:
+  tide_analysis:
+    path: ../../utility/tide_analysis
+
+flutter:
+  uses-material-design: true

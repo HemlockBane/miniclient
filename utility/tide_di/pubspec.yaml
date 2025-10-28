@@ -1,0 +1,10 @@
+name: tide_di
+description: Tide dependency injection
+version: 0.0.1
+environment:
+  sdk: ^3.6.0 # or newer
+dependencies:
+  get_it: ^8.0.3
+dev_dependencies:
+  tide_analysis:
+    path: ../tide_analysis
